@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-separator-hotkey",
+  "name": "Separator Hotkey",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Insert two newlines, three hyphens, and two newlines at the editor selection.",
+  "author": "neutrinoevent",
+  "isDesktopOnly": false
+}
